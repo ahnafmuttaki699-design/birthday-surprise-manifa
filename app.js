@@ -179,18 +179,7 @@
     })();
   }
 
-  /* ---------- Build gallery, hearts, letter (Steps 4, 5, 7) ---------- */
-  var galleryGrid = $("galleryGrid");
-  (C.gallery || []).forEach(function (item, idx) {
-    var fig = document.createElement("figure"); fig.className = "gallery-item";
-    fig.style.animationDelay = (idx * 0.12) + "s";
-    var img = document.createElement("img");
-    img.src = item.src; img.alt = item.caption || "A treasured memory";
-    img.loading = "lazy";
-    var cap = document.createElement("figcaption"); cap.textContent = item.caption || "";
-    fig.appendChild(img); fig.appendChild(cap); galleryGrid.appendChild(fig);
-  });
-
+  /* ---------- Build hearts, letter (Steps 4, 5) ---------- */
   var heartsGrid = $("heartsGrid"), opened = {}, openedCount = 0;
   (C.reasons || []).slice(0, 10).forEach(function (reason, idx) {
     var b = document.createElement("button");

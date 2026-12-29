@@ -38,10 +38,6 @@ h3{font-size:24px;margin:0 0 14px}
 .hero-caption{font-size:20px;font-weight:700;margin:22px 0 0;color:#8b1e83}
 .typed-text{font-size:clamp(34px,9vw,56px);min-height:1.3em;color:#a21caf;text-shadow:0 3px 0 #fff}
 .typed-text::after{content:"♥";color:var(--pink);animation:heartbeat 1.2s infinite;display:inline-block;margin-left:6px}
-.gallery-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;width:100%;max-width:560px;margin-top:8px}
-.gallery-item{background:rgba(255,255,255,.9);border-radius:20px;overflow:hidden;box-shadow:0 14px 34px rgba(140,50,130,.22);animation:floatIn .7s ease both}
-.gallery-item img{width:100%;height:170px;object-fit:cover;display:block}
-.gallery-item figcaption{padding:10px 12px 14px;font-size:14px;font-weight:600;line-height:1.4}
 @keyframes floatIn{from{opacity:0;transform:translateY(26px)}to{opacity:1;transform:translateY(0)}}
 .hearts-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;width:100%;max-width:520px;margin:20px 0 6px}
 .heart-btn{aspect-ratio:1;border:0;background:transparent;font-size:clamp(38px,11vw,56px);line-height:1;color:#e9d5ff;text-shadow:0 4px 10px rgba(140,50,130,.25);transition:transform .18s ease,color .25s ease}
@@ -81,5 +77,4 @@ h3{font-size:24px;margin:0 0 14px}
 .love-letter p{font-size:17px;line-height:1.75;margin:0 0 14px}
 .signature{font-size:20px!important;font-weight:800;color:#c026d3;text-align:right;margin-bottom:0!important}
 .final-line{font-size:22px;font-weight:800;color:#a21caf;margin-top:28px}
-@media (min-width:640px){.gallery-item img{height:210px}}
 @media (prefers-reduced-motion:reduce){*{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}html{scroll-behavior:auto}}
