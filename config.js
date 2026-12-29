@@ -11,8 +11,7 @@ window.CONFIG = {
   girlfriendName: "Manifa",
 
   // 2) Hero photo shown after the correct code (Step 2)
-  // Replace assets/hero.svg with your own photo, e.g. "assets/hero.jpg"
-  heroPhoto: "assets/hero.svg",
+  heroPhoto: "assets/hero.jpg",
   heroCaption: "The most beautiful girl in the world",
 
   // 3) Background music (Step 3)
@@ -22,10 +21,10 @@ window.CONFIG = {
 
   // 4) Photo memory gallery (Step 4) - add, remove or reorder freely
   gallery: [
-    { src: "assets/memory-1.svg", caption: "Our first sweet memory" },
-    { src: "assets/memory-2.svg", caption: "That smile I never forget" },
-    { src: "assets/memory-3.svg", caption: "Every moment with you is magic" },
-    { src: "assets/memory-4.svg", caption: "Here is to many more memories" }
+    { src: "assets/memory-1.jpg", caption: "Our first sweet memory" },
+    { src: "assets/memory-2.jpg", caption: "That smile I never forget" },
+    { src: "assets/memory-3.jpg", caption: "Every moment with you is magic" },
+    { src: "assets/memory-4.jpg", caption: "Here is to many more memories" }
   ],
 
   // 5) "Why I love you" - exactly 10 reasons, one per heart (Step 5)

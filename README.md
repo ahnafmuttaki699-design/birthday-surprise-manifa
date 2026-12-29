@@ -29,7 +29,7 @@ Everything personal is in **`config.js`** at the top of the repo:
 - `loveLetter`, `loveLetterTitle`, `signature` - your letter text
 
 Upload replacement photos into the `assets/` folder (keep the same file names
-like `hero.svg`, or update the paths in `config.js`). Commit the change and
+like `hero.jpg`, or update the paths in `config.js`). Commit the change and
 GitHub Pages updates the live site automatically.
 
 ## Privacy note
@@ -42,4 +42,4 @@ real password protection. Only publish photos/video you are happy to share.
 - `style.css` - soft pink/purple design and animations
 - `app.js` - code check, petals, typing, music, hearts, cake, confetti
 - `config.js` - every personal setting in one place
-- `assets/` - placeholder photos/video poster to replace
+- `assets/` - her photos and the video poster
