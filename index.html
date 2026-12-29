@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>A Birthday Surprise For You</title>
+<meta name="description" content="A romantic birthday surprise made with love.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="petals" aria-hidden="true"></div>
+<canvas id="confettiCanvas" aria-hidden="true"></canvas>
+
+<button id="muteBtn" class="mute-btn hidden" type="button" aria-label="Mute music">🔊 Music on</button>
+
+<!-- STEP 1: Secret code -->
+<section id="lockScreen" class="screen lock-screen">
+  <div class="lock-card">
+    <div class="lock-heart" aria-hidden="true">♥</div>
+    <h1>A surprise made for you</h1>
+    <p class="subtitle">Enter the secret code to open your surprise</p>
+    <div class="code-boxes" id="codeBoxes">
+      <input class="code-input" inputmode="numeric" autocomplete="off" maxlength="1" aria-label="First digit of the secret code">
+      <input class="code-input" inputmode="numeric" autocomplete="off" maxlength="1" aria-label="Second digit of the secret code">
+      <input class="code-input" inputmode="numeric" autocomplete="off" maxlength="1" aria-label="Third digit of the secret code">
+    </div>
+    <p id="codeMessage" class="code-message" role="status" aria-live="polite"></p>
+    <button id="unlockBtn" class="primary-btn" type="button">Open my surprise</button>
+    <p class="hint">Hint: a lucky number meant only for you</p>
+  </div>
+</section>
+
+<main id="surpriseContent" class="hidden">
+  <!-- STEP 2: Hero photo floats up with petals -->
+  <section id="heroSection" class="screen hero-section">
+    <div class="hero-photo-wrap">
+      <img id="heroPhoto" src="assets/hero.svg" alt="A beautiful photo of her">
+    </div>
+    <p id="heroCaption" class="hero-caption"></p>
+    <button class="next-btn" type="button" data-target="birthdaySection">Next: Your birthday message ↓</button>
+  </section>
+
+  <!-- STEP 3: Typed Happy Birthday + music -->
+  <section id="birthdaySection" class="screen">
+    <p class="section-kicker">For the birthday girl</p>
+    <h2 id="typedText" class="typed-text" aria-label="Happy Birthday"></h2>
+    <p class="soft-text">Today the world became brighter because you were born.</p>
+    <button class="next-btn" type="button" data-target="gallerySection">Next: Our memories ↓</button>
+  </section>
+
+  <!-- STEP 4: Photo memory gallery -->
+  <section id="gallerySection" class="screen">
+    <p class="section-kicker">Our memories</p>
+    <h2>Photos I treasure</h2>
+    <div id="galleryGrid" class="gallery-grid"></div>
+    <button class="next-btn" type="button" data-target="heartsSection">Next: Why I love you ↓</button>
+  </section>
+
+  <!-- STEP 5: Why I love you - 10 hearts -->
+  <section id="heartsSection" class="screen">
+    <p class="section-kicker">From my heart</p>
+    <h2>Why I love you</h2>
+    <p class="soft-text">Tap each heart to reveal a reason. There are 10 waiting for you.</p>
+    <div id="heartsGrid" class="hearts-grid"></div>
+    <p id="heartsProgress" class="hearts-progress" role="status">0 of 10 hearts opened</p>
+    <div id="reasonCard" class="reason-card hidden" role="status">
+      <span class="reason-heart" aria-hidden="true">♥</span>
+      <p id="reasonText"></p>
+    </div>
+    <button class="next-btn" type="button" data-target="cakeSection">Next: Make a wish ↓</button>
+  </section>
+
+  <!-- STEP 6: Birthday cake -->
+  <section id="cakeSection" class="screen">
+    <p class="section-kicker">Make a wish</p>
+    <h2>Blow out the candles</h2>
+    <p class="soft-text">Tap each candle flame to blow it out.</p>
+
+    <div class="cake" role="group" aria-label="Birthday cake with candles">
+      <div class="candles" id="candles"></div>
+      <div class="cake-layer layer-top"><span class="icing"></span></div>
+      <div class="cake-layer layer-mid"><span class="icing"></span></div>
+      <div class="cake-layer layer-bottom"><span class="icing"></span></div>
+      <div class="cake-plate"></div>
+    </div>
+
+    <p id="cakeStatus" class="cake-status" role="status">5 candles are still shining</p>
+    <div id="wishBox" class="wish-box hidden">
+      <p class="wish-title">Close your eyes and make a wish…</p>
+      <button id="wishBtn" class="primary-btn" type="button">✨ Make a wish ✨</button>
+      <p id="wishMessage" class="wish-message" role="status"></p>
+    </div>
+    <button id="relightBtn" class="ghost-btn hidden" type="button">Light the candles again</button>
+    <button class="next-btn" type="button" data-target="finalSection">Next: Your final surprise ↓</button>
+  </section>
+
+  <!-- STEP 7: Final surprise - video + love letter -->
+  <section id="finalSection" class="screen final-section">
+    <p class="section-kicker">One last surprise</p>
+    <h2>Just for you</h2>
+
+    <div id="videoWrap" class="video-wrap">
+      <video id="surpriseVideo" controls playsinline preload="metadata"></video>
+      <div id="videoPlaceholder" class="video-placeholder">
+        <span class="play-icon" aria-hidden="true">▶</span>
+        <p>Your special video will play here</p>
+      </div>
+    </div>
+
+    <article class="love-letter">
+      <h3 id="loveLetterTitle">A letter for you</h3>
+      <div id="loveLetterBody"></div>
+      <p id="loveSignature" class="signature"></p>
+    </article>
+    <p class="final-line">Happy birthday, my love ♥</p>
+  </section>
+</main>
+
+<script src="config.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
